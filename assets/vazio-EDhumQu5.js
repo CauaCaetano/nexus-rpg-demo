@@ -1,0 +1,1 @@
+var e=()=>{throw Error(`Essa função fica desligada na demonstração: ela precisa do servidor da mesa instalado.`)},t=new Proxy(e,{get:(e,n)=>n==="default"?t:n===Symbol.toPrimitive?void 0:t,apply:e});export{t};
