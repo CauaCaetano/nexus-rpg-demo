@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cauacaetano.github.io/nexus-rpg-demo/sitemap.xml

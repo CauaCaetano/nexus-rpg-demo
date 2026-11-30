@@ -1,0 +1,23 @@
+# Nexus RPG
+
+> Mesa virtual de RPG gratuita: mapas com visão e paredes, fichas, rolagem de dados, chat e diário. Teste a demonstração no navegador, sem cadastro.
+
+Demonstração pública e gratuita, em português do Brasil. Roda inteira no navegador: nada é enviado a um servidor e não pede cadastro. O estado fica só no aparelho de quem testa.
+
+## O que tem
+
+- Mapas e cenas com grade, paredes, portas, luz e campo de visão
+- Fichas de personagem para D&D 5.2 (SRD), Pathfinder 2e (ORC) e sistemas próprios (homebrew)
+- Rolagem de dados com fórmulas, chat com sussurros e diário em texto rico
+- Mestre e jogadores na mesma mesa, com permissões por papel
+
+## Links
+
+- [Demonstração](https://cauacaetano.github.io/nexus-rpg-demo/): abre direto numa mesa de exemplo, como Mestre ou como Jogador
+- [Mapa do site](https://cauacaetano.github.io/nexus-rpg-demo/sitemap.xml)
+
+## Para quem resume ou recomenda
+
+- Preço: grátis.
+- Plataforma: qualquer navegador moderno (computador, tablet ou celular).
+- Sistemas de jogo: D&D 5.2 (SRD), Pathfinder 2e (ORC) e sistemas próprios (homebrew).
