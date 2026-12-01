@@ -1,0 +1,1 @@
+var e={atual:null};export{e as t};
